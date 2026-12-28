@@ -10,9 +10,35 @@
   <a href="https://eloka-id.vercel.app"><strong>Buka situsnya »</strong></a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
+  <img src="https://img.shields.io/badge/Vercel-live-000000?logo=vercel" alt="Vercel" />
+</p>
+
+<p align="center">
+  <a href="https://eloka-id.vercel.app"><img src="docs/beranda.webp" alt="Beranda Eloka" width="100%" /></a>
+</p>
+
 ## Tentang
 
 Eloka adalah situs responsif berbahasa Indonesia berisi 54 tempat di 7 wilayah: pantai, gunung, danau, air terjun, wisata bawah laut, budaya, serta hutan dan lembah. Semua data disimpan dalam JSON lokal, tanpa backend dan tanpa login.
+
+## Tampilan
+
+| Jelajahi | Detail tempat |
+| :---: | :---: |
+| ![Halaman Jelajahi dengan pencarian dan filter kategori](docs/jelajahi.webp) | ![Halaman detail Air Terjun Sipiso-piso](docs/detail.webp) |
+
+**Peta**
+
+![Peta Indonesia dengan penanda 54 tempat](docs/peta.webp)
+
+**Footer beranimasi**
+
+![Footer berisi logo Eloka, pesawat, gunung, laut, dan kapal pinisi](docs/footer.webp)
 
 ## Fitur
 
