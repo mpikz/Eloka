@@ -1,0 +1,2677 @@
+[
+  {
+    "id": "danau-toba",
+    "nama": "Danau Toba",
+    "provinsi": "Sumatera Utara",
+    "wilayah": "Sumatra",
+    "kategori": [
+      "Danau",
+      "Budaya"
+    ],
+    "deskripsi": "Danau vulkanik raksasa yang terbentuk dari letusan purba, dengan Pulau Samosir di tengahnya. Perpaduan air tenang, perbukitan hijau, dan budaya Batak.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Menyeberang ke Pulau Samosir",
+      "Mengunjungi desa adat Batak",
+      "Menikmati panorama dari perbukitan"
+    ],
+    "tips": [
+      "Bawa jaket karena malam terasa sejuk",
+      "Cek jadwal kapal penyeberangan sebelum berangkat"
+    ],
+    "akses": "Terbang ke Bandara Silangit atau Kualanamu, lalu lanjut lewat darat menuju Parapat.",
+    "koordinat": {
+      "lat": 2.6845,
+      "lng": 98.8756
+    },
+    "gambar": [
+      {
+        "src": "/foto/danau-toba-0.webp",
+        "alt": "Foto Danau Toba",
+        "kredit": "Bisajunisa, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Lake_Toba_and_the_surrounding_hills.jpg"
+      },
+      {
+        "src": "/foto/danau-toba-9.webp",
+        "alt": "Foto Danau Toba",
+        "kredit": "Franklin Daniel Situmorang, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:A_piece_of_heaven_in_Samosir_Island.jpg"
+      },
+      {
+        "src": "/foto/danau-toba-5.webp",
+        "alt": "Foto Danau Toba",
+        "kredit": "Leontopodium72, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Danau_di_Bawah_Awan.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "ngarai-sianok",
+    "nama": "Ngarai Sianok",
+    "provinsi": "Sumatera Barat",
+    "wilayah": "Sumatra",
+    "kategori": [
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Lembah curam berdinding tegak di tepi Kota Bukittinggi, dengan sungai berkelok di dasarnya dan Gunung Singgalang di kejauhan.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Menikmati pemandangan dari Taman Panorama",
+      "Berjalan menyusuri dasar lembah",
+      "Mampir ke Lubang Jepang"
+    ],
+    "tips": [
+      "Datang pagi saat udara masih jernih",
+      "Pakai alas kaki yang tidak licin"
+    ],
+    "akses": "Sekitar dua sampai tiga jam perjalanan darat dari Kota Padang menuju Bukittinggi.",
+    "koordinat": {
+      "lat": -0.3069,
+      "lng": 100.3646
+    },
+    "gambar": [
+      {
+        "src": "/foto/ngarai-sianok-2.webp",
+        "alt": "Foto Ngarai Sianok",
+        "kredit": "DahliaDahlia Putri, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Ngarai_Sianok_Bukit_Tinggi.jpg"
+      },
+      {
+        "src": "/foto/ngarai-sianok-3.webp",
+        "alt": "Foto Ngarai Sianok",
+        "kredit": "Adhmi, CC BY 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Ngarai_Sianok_nan_Hijau.jpg"
+      },
+      {
+        "src": "/foto/ngarai-sianok-0.webp",
+        "alt": "Foto Ngarai Sianok",
+        "kredit": "Crisco 1492, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Ngarai_Sianok,_Bukittinggi,_2017-02-12_03.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "pulau-belitung",
+    "nama": "Pulau Belitung",
+    "provinsi": "Kepulauan Bangka Belitung",
+    "wilayah": "Sumatra",
+    "kategori": [
+      "Pantai",
+      "Bawah Laut"
+    ],
+    "deskripsi": "Pulau dengan pantai berpasir putih, air jernih, dan gugusan batu granit besar yang menjadi ciri khasnya.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Berkeliling pulau kecil dengan perahu",
+      "Snorkeling",
+      "Memotret batu granit di Tanjung Tinggi"
+    ],
+    "tips": [
+      "Sewa perahu pada pagi hari saat laut lebih tenang",
+      "Gunakan tabir surya ramah terumbu"
+    ],
+    "akses": "Penerbangan menuju Bandara H.A.S. Hanandjoeddin di Tanjung Pandan.",
+    "koordinat": {
+      "lat": -2.5537,
+      "lng": 107.6655
+    },
+    "gambar": [
+      {
+        "src": "/foto/pulau-belitung-9.webp",
+        "alt": "Foto Pulau Belitung",
+        "kredit": "Christine Anggeline, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Big_Rocks_Taking_a_bath_in_the_Low_Tide.jpg"
+      },
+      {
+        "src": "/foto/pulau-belitung-4.webp",
+        "alt": "Foto Pulau Belitung",
+        "kredit": "Ayufib, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Aerial_View_Lengkuas_3.jpg"
+      },
+      {
+        "src": "/foto/pulau-belitung-2.webp",
+        "alt": "Foto Pulau Belitung",
+        "kredit": "Ayufib, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Batu_Pantai_Tanjung_Tinggi.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "gunung-bromo",
+    "nama": "Gunung Bromo",
+    "provinsi": "Jawa Timur",
+    "wilayah": "Jawa",
+    "kategori": [
+      "Gunung"
+    ],
+    "deskripsi": "Gunung api aktif di tengah kaldera Tengger yang dikelilingi lautan pasir. Terkenal dengan pemandangan matahari terbitnya.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Melihat matahari terbit dari Penanjakan",
+      "Menyusuri lautan pasir",
+      "Mendaki tangga menuju bibir kawah"
+    ],
+    "tips": [
+      "Suhu dini hari sangat dingin, bawa jaket tebal",
+      "Gunakan masker untuk debu vulkanik",
+      "Cek status aktivitas gunung sebelum berangkat"
+    ],
+    "akses": "Akses umum lewat Probolinggo, Pasuruan, atau Malang, dilanjutkan dengan jip.",
+    "koordinat": {
+      "lat": -7.9425,
+      "lng": 112.953
+    },
+    "gambar": [
+      {
+        "src": "/foto/gunung-bromo-9.webp",
+        "alt": "Foto Gunung Bromo",
+        "kredit": "Sheikh Izham from Malaysia, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Bromo_@_Sunrise_(25526727525).jpg"
+      },
+      {
+        "src": "/foto/gunung-bromo-2.webp",
+        "alt": "Foto Gunung Bromo",
+        "kredit": "ArrizalArya, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Batok_di_Mata_Bromo.jpg"
+      },
+      {
+        "src": "/foto/gunung-bromo-5.webp",
+        "alt": "Foto Gunung Bromo",
+        "kredit": "Vincent Tjianattan, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Bromo_1.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "candi-borobudur",
+    "nama": "Candi Borobudur",
+    "provinsi": "Jawa Tengah",
+    "wilayah": "Jawa",
+    "kategori": [
+      "Budaya"
+    ],
+    "deskripsi": "Candi Buddha abad ke-9 dengan ribuan panel relief dan stupa bertingkat, diakui UNESCO sebagai Warisan Dunia.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Mengamati relief bersama pemandu",
+      "Berkeliling taman candi",
+      "Menjelajahi desa wisata di sekitarnya"
+    ],
+    "tips": [
+      "Berpakaian sopan dan nyaman",
+      "Cek aturan naik ke struktur candi sebelum datang"
+    ],
+    "akses": "Sekitar satu sampai satu setengah jam perjalanan darat dari Yogyakarta.",
+    "koordinat": {
+      "lat": -7.6079,
+      "lng": 110.2038
+    },
+    "gambar": [
+      {
+        "src": "/foto/candi-borobudur-13.webp",
+        "alt": "Foto Candi Borobudur",
+        "kredit": "CEphoto, Uwe Aranas, CC BY-SA 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-06.jpg"
+      },
+      {
+        "src": "/foto/candi-borobudur-17.webp",
+        "alt": "Foto Candi Borobudur",
+        "kredit": "Anandajoti, CC BY-SA 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:001_View_of_Borobudur.jpg"
+      },
+      {
+        "src": "/foto/candi-borobudur-11.webp",
+        "alt": "Foto Candi Borobudur",
+        "kredit": "Heaven's Army (uploader at EN.Wikipedia), CC BY 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Borobudur_2008.JPG"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "kawah-ijen",
+    "nama": "Kawah Ijen",
+    "provinsi": "Jawa Timur",
+    "wilayah": "Jawa",
+    "kategori": [
+      "Gunung",
+      "Danau"
+    ],
+    "deskripsi": "Kawah gunung api dengan danau asam berwarna toska dan fenomena api biru dari gas belerang pada dini hari.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Mendaki menuju bibir kawah",
+      "Melihat api biru",
+      "Menikmati matahari terbit"
+    ],
+    "tips": [
+      "Pakai masker gas saat dekat sumber belerang",
+      "Bawa senter dan jaket",
+      "Cek izin pendakian terbaru"
+    ],
+    "akses": "Dicapai dari Banyuwangi atau Bondowoso menuju pos Paltuding, lalu berjalan kaki.",
+    "koordinat": {
+      "lat": -8.058,
+      "lng": 114.242
+    },
+    "gambar": [
+      {
+        "src": "/foto/kawah-ijen-5.webp",
+        "alt": "Foto Kawah Ijen",
+        "kredit": "Triy Purnama, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Danau_Belerang_Ijen.jpg"
+      },
+      {
+        "src": "/foto/kawah-ijen-9.webp",
+        "alt": "Foto Kawah Ijen",
+        "kredit": "Avrian Priyono, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Banyuwangi_Landscapce_View_from_Ijen_Mountain.jpg"
+      },
+      {
+        "src": "/foto/kawah-ijen-2.webp",
+        "alt": "Foto Kawah Ijen",
+        "kredit": "DANIEL JULIE from Paris, France, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:DSC00316_Java_East_Kawah_Ijen_Volcano_Caldeira_and_acide_Lake_and_Sulfured_(6224356958).jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "air-terjun-tumpak-sewu",
+    "nama": "Air Terjun Tumpak Sewu",
+    "provinsi": "Jawa Timur",
+    "wilayah": "Jawa",
+    "kategori": [
+      "Air Terjun",
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Air terjun melingkar menyerupai tirai raksasa di perbatasan Lumajang dan Malang, dengan latar Gunung Semeru.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Melihat panorama dari titik pandang",
+      "Turun ke dasar lembah bersama pemandu"
+    ],
+    "tips": [
+      "Jalur turun curam dan basah, pakai sepatu yang kuat",
+      "Hindari datang saat hujan deras"
+    ],
+    "akses": "Perjalanan darat dari Malang atau Lumajang.",
+    "koordinat": {
+      "lat": -8.2302,
+      "lng": 112.9178
+    },
+    "gambar": [
+      {
+        "src": "/foto/air-terjun-tumpak-sewu-4.webp",
+        "alt": "Foto Air Terjun Tumpak Sewu",
+        "kredit": "Ivu Fajar Samsumar, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Coban_Sewu_Waterfall.jpg"
+      },
+      {
+        "src": "/foto/air-terjun-tumpak-sewu-9.webp",
+        "alt": "Foto Air Terjun Tumpak Sewu",
+        "kredit": "Mcbobgorge, CC0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Tumpak_Sewu_waterfall_from_the_canyon_floor,_September_2026.jpg"
+      },
+      {
+        "src": "/foto/air-terjun-tumpak-sewu-3.webp",
+        "alt": "Foto Air Terjun Tumpak Sewu",
+        "kredit": "Avrian Priyono, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:CobanSewu_Waterfall.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "broken-beach",
+    "nama": "Broken Beach",
+    "provinsi": "Bali",
+    "wilayah": "Bali dan Nusa Tenggara",
+    "kategori": [
+      "Pantai"
+    ],
+    "deskripsi": "Teluk melingkar di Nusa Penida dengan lengkungan batu alami yang membiarkan air laut toska masuk dari samudra.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Menikmati pemandangan dari tebing",
+      "Berjalan ke Angel Billabong di dekatnya"
+    ],
+    "tips": [
+      "Jangan mendekati tepi tebing",
+      "Bawa topi dan air minum karena minim peneduh"
+    ],
+    "akses": "Kapal cepat dari Sanur ke Nusa Penida, lalu lanjut lewat darat.",
+    "koordinat": {
+      "lat": -8.7327,
+      "lng": 115.4508
+    },
+    "gambar": [
+      {
+        "src": "/foto/broken-beach-14.webp",
+        "alt": "Foto Broken Beach",
+        "kredit": "Aaron Rentfrew, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Broken_Beach.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "pulau-padar",
+    "nama": "Pulau Padar",
+    "provinsi": "Nusa Tenggara Timur",
+    "wilayah": "Bali dan Nusa Tenggara",
+    "kategori": [
+      "Pantai",
+      "Gunung"
+    ],
+    "deskripsi": "Pulau berbukit di Taman Nasional Komodo dengan teluk-teluk berpasir yang terlihat indah dari puncaknya.",
+    "waktuTerbaik": "April sampai Desember",
+    "aktivitas": [
+      "Mendaki bukit untuk melihat tiga teluk",
+      "Berlayar dengan kapal wisata"
+    ],
+    "tips": [
+      "Mendaki pagi atau sore untuk menghindari panas",
+      "Ikuti aturan taman nasional"
+    ],
+    "akses": "Kapal wisata dari Labuan Bajo.",
+    "koordinat": {
+      "lat": -8.654,
+      "lng": 119.576
+    },
+    "gambar": [
+      {
+        "src": "/foto/pulau-padar-2.webp",
+        "alt": "Foto Pulau Padar",
+        "kredit": "Vinh Pham fluffpiece, CC0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Padar_Island_(Unsplash).jpg"
+      },
+      {
+        "src": "/foto/pulau-padar-7.webp",
+        "alt": "Foto Pulau Padar",
+        "kredit": "Jefri Yunikson Beeh, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Beautiful_View_Of_Padar_Island.jpg"
+      },
+      {
+        "src": "/foto/pulau-padar-3.webp",
+        "alt": "Foto Pulau Padar",
+        "kredit": "Irdan nofriza nasution, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Padar_beach.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "gunung-rinjani",
+    "nama": "Gunung Rinjani",
+    "provinsi": "Nusa Tenggara Barat",
+    "wilayah": "Bali dan Nusa Tenggara",
+    "kategori": [
+      "Gunung",
+      "Danau"
+    ],
+    "deskripsi": "Gunung api di Pulau Lombok dengan Danau Segara Anak di dalam kalderanya, salah satu jalur pendakian terfavorit.",
+    "waktuTerbaik": "April sampai November",
+    "aktivitas": [
+      "Mendaki hingga bibir kawah",
+      "Berkemah",
+      "Turun ke Danau Segara Anak"
+    ],
+    "tips": [
+      "Daftar lewat jalur resmi dan cek jadwal buka pendakian",
+      "Siapkan fisik dan perlengkapan hangat"
+    ],
+    "akses": "Mulai dari Sembalun atau Senaru, dapat dicapai lewat darat dari Mataram.",
+    "koordinat": {
+      "lat": -8.4113,
+      "lng": 116.4573
+    },
+    "gambar": [
+      {
+        "src": "/foto/gunung-rinjani-4.webp",
+        "alt": "Foto Gunung Rinjani",
+        "kredit": "Aldoarianto.87, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Gunung_rinjani.jpg"
+      },
+      {
+        "src": "/foto/gunung-rinjani-1.webp",
+        "alt": "Foto Gunung Rinjani",
+        "kredit": "Ridgelight / Mount Rinjani Adventures (https://mount-rinjani, CC BY 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Segara_Anak_from_the_Sembalun_crater_rim_of_Mount_Rinjani_at_dawn.jpg"
+      },
+      {
+        "src": "/foto/gunung-rinjani-5.webp",
+        "alt": "Foto Gunung Rinjani",
+        "kredit": "Midori, CC BY 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Segara_Anak_Lake_view_from_Mt._Rinjani%27s_summit.JPG"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "kepulauan-derawan",
+    "nama": "Kepulauan Derawan",
+    "provinsi": "Kalimantan Timur",
+    "wilayah": "Kalimantan",
+    "kategori": [
+      "Pantai",
+      "Bawah Laut"
+    ],
+    "deskripsi": "Gugusan pulau di Berau dengan laut jernih, penyu yang berenang di dekat dermaga, dan titik selam yang kaya.",
+    "waktuTerbaik": "Maret sampai Oktober",
+    "aktivitas": [
+      "Snorkeling dan menyelam",
+      "Melihat penyu",
+      "Berkeliling pulau dengan perahu cepat"
+    ],
+    "tips": [
+      "Jangan menyentuh atau memberi makan penyu",
+      "Bawa uang tunai secukupnya"
+    ],
+    "akses": "Terbang ke Berau, lanjut darat ke Tanjung Batu, lalu menyeberang dengan perahu.",
+    "koordinat": {
+      "lat": 2.285,
+      "lng": 118.243
+    },
+    "gambar": [
+      {
+        "src": "/foto/kepulauan-derawan-3.webp",
+        "alt": "Foto Kepulauan Derawan",
+        "kredit": "Avrian Priyono, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Manimbora_Island.jpg"
+      },
+      {
+        "src": "/foto/kepulauan-derawan-2.webp",
+        "alt": "Foto Kepulauan Derawan",
+        "kredit": "Iwandimas84, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Derawan_islands.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "tanjung-puting",
+    "nama": "Tanjung Puting",
+    "provinsi": "Kalimantan Tengah",
+    "wilayah": "Kalimantan",
+    "kategori": [
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Taman nasional berhutan rawa yang menjadi rumah orangutan. Dijelajahi dengan menyusuri sungai memakai perahu klotok.",
+    "waktuTerbaik": "Juni sampai September",
+    "aktivitas": [
+      "Menyusuri sungai dengan klotok",
+      "Mengamati orangutan di pos pemantauan"
+    ],
+    "tips": [
+      "Ikuti arahan petugas saat dekat satwa",
+      "Bawa obat antinyamuk"
+    ],
+    "akses": "Terbang ke Pangkalan Bun, lalu darat ke Pelabuhan Kumai.",
+    "koordinat": {
+      "lat": -2.968,
+      "lng": 111.905
+    },
+    "gambar": [
+      {
+        "src": "/foto/tanjung-puting-1.webp",
+        "alt": "Foto Tanjung Puting",
+        "kredit": "Thomas Fuhrmann, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_01.jpg"
+      },
+      {
+        "src": "/foto/tanjung-puting-2.webp",
+        "alt": "Foto Tanjung Puting",
+        "kredit": "Thomas Fuhrmann, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_02.jpg"
+      },
+      {
+        "src": "/foto/tanjung-puting-9.webp",
+        "alt": "Foto Tanjung Puting",
+        "kredit": "Jorge Franganillo, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Crab-eating_macaque_at_Tanjung_Puting_National_Park_(50048272902).jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "danau-labuan-cermin",
+    "nama": "Danau Labuan Cermin",
+    "provinsi": "Kalimantan Timur",
+    "wilayah": "Kalimantan",
+    "kategori": [
+      "Danau"
+    ],
+    "deskripsi": "Danau sebening kaca di Biduk-Biduk yang dikenal dengan lapisan air tawar di atas air asin.",
+    "waktuTerbaik": "Maret sampai Oktober",
+    "aktivitas": [
+      "Berenang",
+      "Naik perahu kecil",
+      "Menikmati hutan di tepi danau"
+    ],
+    "tips": [
+      "Gunakan pelampung",
+      "Jaga kejernihan air, jangan buang apa pun"
+    ],
+    "akses": "Perjalanan darat panjang dari Berau menuju Biduk-Biduk, lalu perahu singkat.",
+    "koordinat": {
+      "lat": 1.0133,
+      "lng": 118.709
+    },
+    "gambar": [
+      {
+        "src": "/foto/danau-labuan-cermin-0.webp",
+        "alt": "Foto Danau Labuan Cermin",
+        "kredit": "Abdulbtg, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Lake_Labuan_Cermin,_East_Kalimantan,_Indonesia.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "bunaken",
+    "nama": "Bunaken",
+    "provinsi": "Sulawesi Utara",
+    "wilayah": "Sulawesi",
+    "kategori": [
+      "Bawah Laut",
+      "Pantai"
+    ],
+    "deskripsi": "Taman laut di dekat Manado yang terkenal dengan dinding terumbu karang curam dan keanekaragaman ikannya.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Menyelam di dinding karang",
+      "Snorkeling",
+      "Naik perahu lantai kaca"
+    ],
+    "tips": [
+      "Jangan menginjak karang",
+      "Pilih operator selam berizin"
+    ],
+    "akses": "Menyeberang dengan perahu dari Pelabuhan Manado.",
+    "koordinat": {
+      "lat": 1.6216,
+      "lng": 124.7616
+    },
+    "gambar": [
+      {
+        "src": "/foto/bunaken-3.webp",
+        "alt": "Foto Bunaken",
+        "kredit": "Sakurai Midori, CC BY-SA 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Bunaken_Marine_Park_(1).JPG"
+      },
+      {
+        "src": "/foto/bunaken-0.webp",
+        "alt": "Foto Bunaken",
+        "kredit": "Sakurai Midori, CC BY-SA 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Boat_at_Tanjung_Perigi_Bunaken_Island.JPG"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "tana-toraja",
+    "nama": "Tana Toraja",
+    "provinsi": "Sulawesi Selatan",
+    "wilayah": "Sulawesi",
+    "kategori": [
+      "Budaya",
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Dataran tinggi dengan rumah adat tongkonan, hamparan sawah, dan tradisi penghormatan leluhur yang masih dijaga.",
+    "waktuTerbaik": "Juni sampai September",
+    "aktivitas": [
+      "Mengunjungi desa tongkonan",
+      "Melihat situs pemakaman tebing",
+      "Menikmati kopi Toraja"
+    ],
+    "tips": [
+      "Minta izin sebelum memotret upacara",
+      "Gunakan pemandu lokal untuk memahami adat"
+    ],
+    "akses": "Perjalanan darat dari Makassar sekitar delapan jam, atau penerbangan ke Bandara Toraja.",
+    "koordinat": {
+      "lat": -3,
+      "lng": 119.85
+    },
+    "gambar": [
+      {
+        "src": "/foto/tana-toraja-5.webp",
+        "alt": "Foto Tana Toraja",
+        "kredit": "Schwarzenfelder, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Das_Hochland_von_Tana_Toraja.jpg"
+      },
+      {
+        "src": "/foto/tana-toraja-4.webp",
+        "alt": "Foto Tana Toraja",
+        "kredit": "Schwarzenfelder, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Rantepao_in_Tana_Toraja_(Indonesien).jpg"
+      },
+      {
+        "src": "/foto/tana-toraja-7.webp",
+        "alt": "Foto Tana Toraja",
+        "kredit": "Jorge Franganillo, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Kuburan_Batu_(49820444623).jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "wakatobi",
+    "nama": "Wakatobi",
+    "provinsi": "Sulawesi Tenggara",
+    "wilayah": "Sulawesi",
+    "kategori": [
+      "Bawah Laut",
+      "Pantai"
+    ],
+    "deskripsi": "Taman nasional laut yang mencakup Wangi-Wangi, Kaledupa, Tomia, dan Binongko, surga bagi penyelam.",
+    "waktuTerbaik": "April sampai Juni dan September sampai November",
+    "aktivitas": [
+      "Menyelam",
+      "Snorkeling",
+      "Mengunjungi permukiman suku Bajo"
+    ],
+    "tips": [
+      "Rencanakan perpindahan antarpulau sejak awal",
+      "Hormati aturan kawasan konservasi"
+    ],
+    "akses": "Penerbangan ke Wangi-Wangi atau kapal dari Kendari dan Baubau.",
+    "koordinat": {
+      "lat": -5.32,
+      "lng": 123.59
+    },
+    "gambar": [
+      {
+        "src": "/foto/wakatobi-4.webp",
+        "alt": "Foto Wakatobi",
+        "kredit": "Pambudiyoga, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Bajo_Village,_Wakatobi.jpg"
+      },
+      {
+        "src": "/foto/wakatobi-7.webp",
+        "alt": "Foto Wakatobi",
+        "kredit": "Christian Gloor from Wakatobi Dive Resort, Indonesia, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Such_a_nice_reef_-_Flickr_-_Christian_Gloor.jpg"
+      },
+      {
+        "src": "/foto/wakatobi-2.webp",
+        "alt": "Foto Wakatobi",
+        "kredit": "BastianKyle, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Reflection_of_Floating_House_of_Bajau_in_Bajau_Sampela_Village_Wakatobi.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "pantai-ora",
+    "nama": "Pantai Ora",
+    "provinsi": "Maluku",
+    "wilayah": "Maluku",
+    "kategori": [
+      "Pantai",
+      "Bawah Laut"
+    ],
+    "deskripsi": "Teluk tenang di utara Pulau Seram dengan penginapan di atas air dan tebing hutan yang menjulang.",
+    "waktuTerbaik": "Oktober sampai April",
+    "aktivitas": [
+      "Snorkeling di depan penginapan",
+      "Menjelajahi teluk dengan perahu"
+    ],
+    "tips": [
+      "Pesan penginapan jauh hari",
+      "Sinyal telepon terbatas"
+    ],
+    "akses": "Dari Ambon menyeberang ke Pulau Seram, lalu darat dan perahu menuju Desa Saleman.",
+    "koordinat": {
+      "lat": -2.977,
+      "lng": 129.374
+    },
+    "gambar": [
+      {
+        "src": "/foto/pantai-ora-4.webp",
+        "alt": "Foto Pantai Ora",
+        "kredit": "Angel Keleyan, CC0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Panorama_Pantai_Ora.jpg"
+      },
+      {
+        "src": "/foto/pantai-ora-5.webp",
+        "alt": "Foto Pantai Ora",
+        "kredit": "Tiket2.com, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Ora_beach_resort,_Maluku.jpg"
+      },
+      {
+        "src": "/foto/pantai-ora-2.webp",
+        "alt": "Foto Pantai Ora",
+        "kredit": "Jinkura71, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Pantai_Ora_1.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "kepulauan-banda",
+    "nama": "Kepulauan Banda",
+    "provinsi": "Maluku",
+    "wilayah": "Maluku",
+    "kategori": [
+      "Bawah Laut",
+      "Budaya"
+    ],
+    "deskripsi": "Gugusan pulau bersejarah penghasil pala, dengan benteng kolonial, gunung api, dan taman laut yang jernih.",
+    "waktuTerbaik": "Oktober sampai November dan Maret sampai April",
+    "aktivitas": [
+      "Mengunjungi Benteng Belgica",
+      "Menyelam",
+      "Melihat kebun pala"
+    ],
+    "tips": [
+      "Jadwal kapal dan pesawat terbatas, beri waktu cadangan",
+      "Bawa uang tunai"
+    ],
+    "akses": "Kapal atau penerbangan perintis dari Ambon menuju Banda Neira.",
+    "koordinat": {
+      "lat": -4.525,
+      "lng": 129.9
+    },
+    "gambar": [
+      {
+        "src": "/foto/kepulauan-banda-2.webp",
+        "alt": "Foto Kepulauan Banda",
+        "kredit": "WiDi, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Banda_Pisang.jpg"
+      },
+      {
+        "src": "/foto/kepulauan-banda-0.webp",
+        "alt": "Foto Kepulauan Banda",
+        "kredit": "WiDi, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Banda_banner.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "pantai-ngurbloat",
+    "nama": "Pantai Ngurbloat",
+    "provinsi": "Maluku",
+    "wilayah": "Maluku",
+    "kategori": [
+      "Pantai"
+    ],
+    "deskripsi": "Pantai panjang di Kepulauan Kei dengan pasir putih yang sangat halus dan air laut yang landai.",
+    "waktuTerbaik": "Oktober sampai Desember dan Maret sampai April",
+    "aktivitas": [
+      "Berjalan di pasir halus",
+      "Berenang",
+      "Menikmati matahari terbenam"
+    ],
+    "tips": [
+      "Bawa tabir surya",
+      "Hormati adat setempat"
+    ],
+    "akses": "Terbang ke Langgur, lalu perjalanan darat menuju Ohoililir.",
+    "koordinat": {
+      "lat": -5.637,
+      "lng": 132.648
+    },
+    "gambar": [
+      {
+        "src": "/foto/pantai-ngurbloat-8.webp",
+        "alt": "Foto Pantai Ngurbloat",
+        "kredit": "Miranda Rachellina, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Clouds_At_Ngurbloat.jpg"
+      },
+      {
+        "src": "/foto/pantai-ngurbloat-7.webp",
+        "alt": "Foto Pantai Ngurbloat",
+        "kredit": "Kankungrebus, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Pantai_Ngurbloat.jpg"
+      },
+      {
+        "src": "/foto/pantai-ngurbloat-6.webp",
+        "alt": "Foto Pantai Ngurbloat",
+        "kredit": "Miranda Rachellina, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Sunset_At_Ngurbloat_Beach.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "raja-ampat",
+    "nama": "Raja Ampat",
+    "provinsi": "Papua Barat Daya",
+    "wilayah": "Papua",
+    "kategori": [
+      "Bawah Laut",
+      "Pantai"
+    ],
+    "deskripsi": "Kepulauan karst di ujung barat Papua dengan salah satu keanekaragaman hayati laut tertinggi di dunia.",
+    "waktuTerbaik": "Oktober sampai April",
+    "aktivitas": [
+      "Menyelam dan snorkeling",
+      "Mendaki titik pandang Piaynemo",
+      "Menginap di homestay warga"
+    ],
+    "tips": [
+      "Siapkan kartu atau izin masuk kawasan konservasi",
+      "Jaga terumbu karang"
+    ],
+    "akses": "Terbang ke Sorong, lalu kapal ke Waisai.",
+    "koordinat": {
+      "lat": -0.55,
+      "lng": 130.52
+    },
+    "gambar": [
+      {
+        "src": "/foto/raja-ampat-6.webp",
+        "alt": "Foto Raja Ampat",
+        "kredit": "I Made Adi Dharmawan, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Beautiful_Raja_Ampat.jpg"
+      },
+      {
+        "src": "/foto/raja-ampat-1.webp",
+        "alt": "Foto Raja Ampat",
+        "kredit": "Rizalubun, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Pulau_Piaynemo,_Raja_Ampat.jpg"
+      },
+      {
+        "src": "/foto/raja-ampat-0.webp",
+        "alt": "Foto Raja Ampat",
+        "kredit": "Hulivili Pro-Mitglied, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Raja_Ampat_1.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "danau-sentani",
+    "nama": "Danau Sentani",
+    "provinsi": "Papua",
+    "wilayah": "Papua",
+    "kategori": [
+      "Danau",
+      "Budaya"
+    ],
+    "deskripsi": "Danau luas di kaki Pegunungan Cycloop dengan pulau-pulau kecil dan kampung adat di tepiannya.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Berperahu antarkampung",
+      "Melihat kerajinan lukisan kulit kayu",
+      "Menikmati pemandangan dari Bukit Teletubbies"
+    ],
+    "tips": [
+      "Minta izin saat berkunjung ke kampung",
+      "Bawa topi"
+    ],
+    "akses": "Dekat Bandara Sentani, Jayapura.",
+    "koordinat": {
+      "lat": -2.615,
+      "lng": 140.52
+    },
+    "gambar": [
+      {
+        "src": "/foto/danau-sentani-1.webp",
+        "alt": "Foto Danau Sentani",
+        "kredit": "Fadil Hanif, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Danau_Sentani_dari_kaki_Pengunungan_Cyclops.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "lembah-baliem",
+    "nama": "Lembah Baliem",
+    "provinsi": "Papua Pegunungan",
+    "wilayah": "Papua",
+    "kategori": [
+      "Hutan dan Lembah",
+      "Budaya"
+    ],
+    "deskripsi": "Lembah di dataran tinggi Jayawijaya yang menjadi rumah masyarakat Dani, dengan lanskap pegunungan yang megah.",
+    "waktuTerbaik": "Juli sampai Agustus",
+    "aktivitas": [
+      "Trekking antarkampung",
+      "Menyaksikan festival budaya",
+      "Belajar tradisi setempat"
+    ],
+    "tips": [
+      "Suhu malam dingin",
+      "Gunakan pemandu lokal",
+      "Cek informasi keamanan terbaru sebelum berangkat"
+    ],
+    "akses": "Penerbangan dari Jayapura ke Wamena.",
+    "koordinat": {
+      "lat": -4.09,
+      "lng": 138.95
+    },
+    "gambar": [
+      {
+        "src": "/foto/lembah-baliem-1.webp",
+        "alt": "Foto Lembah Baliem",
+        "kredit": "Lasthib, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:20170905_Papouasie_Baliem_valley.jpg"
+      },
+      {
+        "src": "/foto/lembah-baliem-4.webp",
+        "alt": "Foto Lembah Baliem",
+        "kredit": "Lasthib, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:20170905_Papouasie_Baliem_valley_3.jpg"
+      },
+      {
+        "src": "/foto/lembah-baliem-0.webp",
+        "alt": "Foto Lembah Baliem",
+        "kredit": "Lasthib, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:20170905_Papouasie_Baliem_valley_1.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "pulau-weh",
+    "nama": "Pulau Weh",
+    "provinsi": "Aceh",
+    "wilayah": "Sumatra",
+    "kategori": [
+      "Pantai",
+      "Bawah Laut"
+    ],
+    "deskripsi": "Pulau kecil di ujung barat Indonesia dengan teluk tenang, taman laut Iboih, dan tugu Kilometer Nol di Sabang.",
+    "waktuTerbaik": "Maret sampai Oktober",
+    "aktivitas": [
+      "Snorkeling di Iboih",
+      "Mengunjungi Tugu Kilometer Nol",
+      "Bersantai di Pantai Sumur Tiga"
+    ],
+    "tips": [
+      "Hormati aturan berpakaian setempat",
+      "Cek jadwal kapal dari Banda Aceh"
+    ],
+    "akses": "Kapal dari Pelabuhan Ulee Lheue, Banda Aceh, menuju Sabang.",
+    "koordinat": {
+      "lat": 5.83,
+      "lng": 95.29
+    },
+    "gambar": [
+      {
+        "src": "/foto/pulau-weh-5.webp",
+        "alt": "Foto Pulau Weh",
+        "kredit": "Tj Pramono, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Balohan_Sea_Port_from_the_hill_of_east_side_of_Weh_Island,_Sabang._Aceh.jpg"
+      },
+      {
+        "src": "/foto/pulau-weh-7.webp",
+        "alt": "Foto Pulau Weh",
+        "kredit": "Dewicilay, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Pulau_rubiah,_sabang,_Aceh,_Sumatra_Utara.jpg"
+      },
+      {
+        "src": "/foto/pulau-weh-1.webp",
+        "alt": "Foto Pulau Weh",
+        "kredit": "Pavel Kirillov from St.Petersburg, Russia, CC BY-SA 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Mangroves_in_Pulau_Weh_(8217722738).jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "danau-maninjau",
+    "nama": "Danau Maninjau",
+    "provinsi": "Sumatera Barat",
+    "wilayah": "Sumatra",
+    "kategori": [
+      "Danau"
+    ],
+    "deskripsi": "Danau kaldera yang tenang dikelilingi perbukitan, terkenal dengan pemandangan dari jalan Kelok Ampek Puluah Ampek.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Melihat danau dari Puncak Lawang",
+      "Bersepeda di tepi danau"
+    ],
+    "tips": [
+      "Jalan menuju danau penuh tikungan tajam",
+      "Datang pagi sebelum kabut naik"
+    ],
+    "akses": "Perjalanan darat sekitar satu jam dari Bukittinggi.",
+    "koordinat": {
+      "lat": -0.31,
+      "lng": 100.19
+    },
+    "gambar": [
+      {
+        "src": "/foto/danau-maninjau-4.webp",
+        "alt": "Foto Danau Maninjau",
+        "kredit": "seven red, CC0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Danau_Maninjau_dari_Lawang.jpg"
+      },
+      {
+        "src": "/foto/danau-maninjau-1.webp",
+        "alt": "Foto Danau Maninjau",
+        "kredit": "Chapsorini, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Maninjau_lake,_west_sumatra_3.jpg"
+      },
+      {
+        "src": "/foto/danau-maninjau-6.webp",
+        "alt": "Foto Danau Maninjau",
+        "kredit": "Wahyudi Muharman, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Cagar_Alam_Maninjau.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "gunung-kerinci",
+    "nama": "Gunung Kerinci",
+    "provinsi": "Jambi",
+    "wilayah": "Sumatra",
+    "kategori": [
+      "Gunung",
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Gunung api tertinggi di Indonesia, menjulang di atas hamparan kebun teh Kayu Aro dan hutan Taman Nasional Kerinci Seblat.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Mendaki lewat jalur resmi",
+      "Berjalan di kebun teh Kayu Aro"
+    ],
+    "tips": [
+      "Daftar pendakian dan cek status gunung",
+      "Suhu puncak sangat dingin"
+    ],
+    "akses": "Perjalanan darat panjang dari Padang atau penerbangan ke Bandara Depati Parbo.",
+    "koordinat": {
+      "lat": -1.697,
+      "lng": 101.264
+    },
+    "gambar": [
+      {
+        "src": "/foto/gunung-kerinci-4.webp",
+        "alt": "Foto Gunung Kerinci",
+        "kredit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Gunung_Kerinci_dari_kebun_teh_6.jpg"
+      },
+      {
+        "src": "/foto/gunung-kerinci-1.webp",
+        "alt": "Foto Gunung Kerinci",
+        "kredit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Gunung_Kerinci_dari_tempat_wisata_Swarga.jpg"
+      },
+      {
+        "src": "/foto/gunung-kerinci-2.webp",
+        "alt": "Foto Gunung Kerinci",
+        "kredit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Gunung_Kerinci_dari_kebun_teh.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "air-terjun-sipiso-piso",
+    "nama": "Air Terjun Sipiso-piso",
+    "provinsi": "Sumatera Utara",
+    "wilayah": "Sumatra",
+    "kategori": [
+      "Air Terjun"
+    ],
+    "deskripsi": "Air terjun tinggi dan ramping yang jatuh dari tebing hijau di ujung utara Danau Toba.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Menikmati panorama dari gardu pandang",
+      "Menuruni tangga ke dasar air terjun"
+    ],
+    "tips": [
+      "Naik kembali cukup menguras tenaga",
+      "Tangga licin saat hujan"
+    ],
+    "akses": "Perjalanan darat sekitar tiga jam dari Medan lewat Berastagi.",
+    "koordinat": {
+      "lat": 2.917,
+      "lng": 98.52
+    },
+    "gambar": [
+      {
+        "src": "/foto/air-terjun-sipiso-piso-0.webp",
+        "alt": "Foto Air Terjun Sipiso-piso",
+        "kredit": "Hendypernando, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Sipiso-piso_Waterfalls.jpg"
+      },
+      {
+        "src": "/foto/air-terjun-sipiso-piso-5.webp",
+        "alt": "Foto Air Terjun Sipiso-piso",
+        "kredit": "NOVA BARUS, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:AIR_TERJUN_SIPISO-PISO_(SUMUT).jpg"
+      },
+      {
+        "src": "/foto/air-terjun-sipiso-piso-7.webp",
+        "alt": "Foto Air Terjun Sipiso-piso",
+        "kredit": "Yorick (http://www.tertiumdatur.blogspot.com), Public domain, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Sipiso-Piso_Falls_Bottom_View.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "way-kambas",
+    "nama": "Taman Nasional Way Kambas",
+    "provinsi": "Lampung",
+    "wilayah": "Sumatra",
+    "kategori": [
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Kawasan konservasi dataran rendah yang dikenal sebagai rumah gajah dan badak Sumatra.",
+    "waktuTerbaik": "Juni sampai September",
+    "aktivitas": [
+      "Mengunjungi pusat konservasi gajah",
+      "Menyusuri sungai bersama petugas"
+    ],
+    "tips": [
+      "Jangan memberi makan satwa",
+      "Cek jam kunjungan sebelum datang"
+    ],
+    "akses": "Perjalanan darat sekitar dua sampai tiga jam dari Bandar Lampung.",
+    "koordinat": {
+      "lat": -4.93,
+      "lng": 105.75
+    },
+    "gambar": [
+      {
+        "src": "/foto/way-kambas-5.webp",
+        "alt": "Foto Taman Nasional Way Kambas",
+        "kredit": "Hurriagusto07, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Herding_elephants.jpg"
+      },
+      {
+        "src": "/foto/way-kambas-4.webp",
+        "alt": "Foto Taman Nasional Way Kambas",
+        "kredit": "Hurriagusto07, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Sumatran_elephants.jpg"
+      },
+      {
+        "src": "/foto/way-kambas-6.webp",
+        "alt": "Foto Taman Nasional Way Kambas",
+        "kredit": "Muredja, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Anak_Gajah_Mandi_Pagi.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "kawah-putih",
+    "nama": "Kawah Putih",
+    "provinsi": "Jawa Barat",
+    "wilayah": "Jawa",
+    "kategori": [
+      "Gunung",
+      "Danau"
+    ],
+    "deskripsi": "Danau kawah di Gunung Patuha dengan air pucat kehijauan dan tanah putih yang dikelilingi pepohonan.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Berjalan di tepi kawah",
+      "Berfoto saat kabut tipis turun"
+    ],
+    "tips": [
+      "Batasi waktu di dekat kawah karena uap belerang",
+      "Bawa masker dan jaket"
+    ],
+    "akses": "Sekitar dua jam perjalanan darat dari Bandung menuju Ciwidey.",
+    "koordinat": {
+      "lat": -7.166,
+      "lng": 107.402
+    },
+    "gambar": [
+      {
+        "src": "/foto/kawah-putih-1.webp",
+        "alt": "Foto Kawah Putih",
+        "kredit": "Gilangsmntr, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Kawah_Putih_in_Bandung.jpg"
+      },
+      {
+        "src": "/foto/kawah-putih-0.webp",
+        "alt": "Foto Kawah Putih",
+        "kredit": "Ilham jayakesuma, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Kawah_putih_2.jpg"
+      },
+      {
+        "src": "/foto/kawah-putih-5.webp",
+        "alt": "Foto Kawah Putih",
+        "kredit": "Dicka Ma'arif Alyatalatthof, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Kawah_Putih.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "candi-prambanan",
+    "nama": "Candi Prambanan",
+    "provinsi": "DI Yogyakarta",
+    "wilayah": "Jawa",
+    "kategori": [
+      "Budaya"
+    ],
+    "deskripsi": "Kompleks candi Hindu abad ke-9 dengan menara-menara ramping berhias relief Ramayana, diakui UNESCO.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Mengamati relief Ramayana",
+      "Menonton sendratari pada jadwal tertentu",
+      "Berkeliling Candi Sewu"
+    ],
+    "tips": [
+      "Datang sore untuk cahaya yang lembut",
+      "Bawa payung atau topi"
+    ],
+    "akses": "Sekitar setengah jam perjalanan darat dari pusat Yogyakarta.",
+    "koordinat": {
+      "lat": -7.752,
+      "lng": 110.4915
+    },
+    "gambar": [
+      {
+        "src": "/foto/candi-prambanan-7.webp",
+        "alt": "Foto Candi Prambanan",
+        "kredit": "Galeri ega, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Candi_Prambanan,_Candi_Hindu_Terbesar_Warisan_Budaya_Indonesia.jpg"
+      },
+      {
+        "src": "/foto/candi-prambanan-4.webp",
+        "alt": "Foto Candi Prambanan",
+        "kredit": "Auliya Marsha, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Wisatawan_Candi_Prambanan.jpg"
+      },
+      {
+        "src": "/foto/candi-prambanan-6.webp",
+        "alt": "Foto Candi Prambanan",
+        "kredit": "FAIZ DILA, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Kegiatan_Pramuka_di_Candi_Prambanan.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "karimunjawa",
+    "nama": "Karimunjawa",
+    "provinsi": "Jawa Tengah",
+    "wilayah": "Jawa",
+    "kategori": [
+      "Pantai",
+      "Bawah Laut"
+    ],
+    "deskripsi": "Gugusan pulau kecil di Laut Jawa dengan pasir putih, air jernih, dan terumbu karang.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Island hopping",
+      "Snorkeling",
+      "Menikmati matahari terbenam di bukit"
+    ],
+    "tips": [
+      "Jadwal kapal bergantung cuaca",
+      "Sediakan uang tunai"
+    ],
+    "akses": "Kapal dari Jepara atau Semarang.",
+    "koordinat": {
+      "lat": -5.85,
+      "lng": 110.43
+    },
+    "gambar": [
+      {
+        "src": "/foto/karimunjawa-7.webp",
+        "alt": "Foto Karimunjawa",
+        "kredit": "Azwari Nugraha, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Karimunjawa_-_a_traditional_boat.jpg"
+      },
+      {
+        "src": "/foto/karimunjawa-6.webp",
+        "alt": "Foto Karimunjawa",
+        "kredit": "RXerself, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Karimunjawa_main_town_in_the_morning.jpg"
+      },
+      {
+        "src": "/foto/karimunjawa-2.webp",
+        "alt": "Foto Karimunjawa",
+        "kredit": "Sabda Priyanto, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Karimunjawa_Freedive.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "dataran-tinggi-dieng",
+    "nama": "Dataran Tinggi Dieng",
+    "provinsi": "Jawa Tengah",
+    "wilayah": "Jawa",
+    "kategori": [
+      "Gunung",
+      "Budaya"
+    ],
+    "deskripsi": "Dataran tinggi berkabut dengan candi-candi tua, telaga berwarna, dan kawah yang masih aktif.",
+    "waktuTerbaik": "Juni sampai September",
+    "aktivitas": [
+      "Melihat matahari terbit dari Sikunir",
+      "Mengunjungi Candi Arjuna",
+      "Berkeliling Telaga Warna"
+    ],
+    "tips": [
+      "Suhu pagi bisa sangat dingin",
+      "Ikuti rambu di area kawah"
+    ],
+    "akses": "Perjalanan darat dari Wonosobo sekitar satu jam.",
+    "koordinat": {
+      "lat": -7.205,
+      "lng": 109.91
+    },
+    "gambar": [
+      {
+        "src": "/foto/dataran-tinggi-dieng-0.webp",
+        "alt": "Foto Dataran Tinggi Dieng",
+        "kredit": "VasenkaPhotography, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Arjuna_Group_-_Java_-_Dieng_Plateau.jpg"
+      },
+      {
+        "src": "/foto/dataran-tinggi-dieng-4.webp",
+        "alt": "Foto Dataran Tinggi Dieng",
+        "kredit": "Detanoraar, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Kompleks_Candi_Arjuna_-_Dieng_Plateau.jpg"
+      },
+      {
+        "src": "/foto/dataran-tinggi-dieng-7.webp",
+        "alt": "Foto Dataran Tinggi Dieng",
+        "kredit": "Sri aini, CC0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Area_Candi_Arjuna_Dieng.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "ujung-kulon",
+    "nama": "Taman Nasional Ujung Kulon",
+    "provinsi": "Banten",
+    "wilayah": "Jawa",
+    "kategori": [
+      "Hutan dan Lembah",
+      "Pantai"
+    ],
+    "deskripsi": "Hutan dan pesisir liar di ujung barat Jawa, habitat terakhir badak Jawa dan diakui UNESCO.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Trekking bersama petugas",
+      "Berperahu ke Pulau Peucang",
+      "Mengamati satwa"
+    ],
+    "tips": [
+      "Urus izin masuk kawasan",
+      "Bawa obat antinyamuk"
+    ],
+    "akses": "Perjalanan darat ke Sumur, lalu kapal ke dalam kawasan.",
+    "koordinat": {
+      "lat": -6.75,
+      "lng": 105.33
+    },
+    "gambar": [
+      {
+        "src": "/foto/ujung-kulon-6.webp",
+        "alt": "Foto Taman Nasional Ujung Kulon",
+        "kredit": "Muhammad Adimaja, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:TAMAN_NASIONAL_UJUNG_KULON.jpg"
+      },
+      {
+        "src": "/foto/ujung-kulon-1.webp",
+        "alt": "Foto Taman Nasional Ujung Kulon",
+        "kredit": "Hullie at Dutch Wikipedia, CC BY-SA 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Ujung_kulon_-_indonesie.jpg"
+      },
+      {
+        "src": "/foto/ujung-kulon-0.webp",
+        "alt": "Foto Taman Nasional Ujung Kulon",
+        "kredit": "Achmad Soerio Hutomo, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Ujung_Kulon_National_Park,_2014.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "green-canyon-pangandaran",
+    "nama": "Green Canyon Pangandaran",
+    "provinsi": "Jawa Barat",
+    "wilayah": "Jawa",
+    "kategori": [
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Aliran sungai berair hijau yang mengalir di antara dinding batu dan stalaktit, dikenal warga sebagai Cukang Taneuh.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Naik perahu menyusuri sungai",
+      "Berenang dengan pelampung"
+    ],
+    "tips": [
+      "Perahu dibatasi saat debit sungai tinggi",
+      "Bawa baju ganti"
+    ],
+    "akses": "Perjalanan darat dari Pangandaran ke dermaga Ciseureuh.",
+    "koordinat": {
+      "lat": -7.733,
+      "lng": 108.45
+    },
+    "gambar": [
+      {
+        "src": "/foto/green-canyon-pangandaran-3.webp",
+        "alt": "Foto Green Canyon Pangandaran",
+        "kredit": "Ocyid X, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Cukang_Taneuh_(Green_Canyon_Indonesia)_Deeper_Part.jpg"
+      },
+      {
+        "src": "/foto/green-canyon-pangandaran-5.webp",
+        "alt": "Foto Green Canyon Pangandaran",
+        "kredit": "Mumu Mulyafi, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Paket_body_rafting_green_canyon_.jpg"
+      },
+      {
+        "src": "/foto/green-canyon-pangandaran-2.webp",
+        "alt": "Foto Green Canyon Pangandaran",
+        "kredit": "Mumu Mulyafi, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Body_rafting_green_canyon_pangandaran.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "tanah-lot",
+    "nama": "Pura Tanah Lot",
+    "provinsi": "Bali",
+    "wilayah": "Bali dan Nusa Tenggara",
+    "kategori": [
+      "Budaya",
+      "Pantai"
+    ],
+    "deskripsi": "Pura di atas batu karang di tepi laut, salah satu siluet matahari terbenam paling dikenal di Bali.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Menikmati matahari terbenam",
+      "Berjalan di tepi karang saat surut"
+    ],
+    "tips": [
+      "Perhatikan jadwal pasang surut",
+      "Kenakan pakaian sopan"
+    ],
+    "akses": "Sekitar satu jam perjalanan darat dari Kuta.",
+    "koordinat": {
+      "lat": -8.6212,
+      "lng": 115.0868
+    },
+    "gambar": [
+      {
+        "src": "/foto/tanah-lot-2.webp",
+        "alt": "Foto Pura Tanah Lot",
+        "kredit": "Jakub Hałun, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Bali_-_Pura_Tanah_Lot,_20220827_1003_1127.jpg"
+      },
+      {
+        "src": "/foto/tanah-lot-6.webp",
+        "alt": "Foto Pura Tanah Lot",
+        "kredit": "Jakub Hałun, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Pura_Tanah_Lot,_Bali,_Indonesia,_20220827_1029_1193.jpg"
+      },
+      {
+        "src": "/foto/tanah-lot-0.webp",
+        "alt": "Foto Pura Tanah Lot",
+        "kredit": "Jakub Hałun, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Bali_-_Pura_Tanah_Lot,_20220827_0957_1108.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "tegallalang",
+    "nama": "Sawah Terasering Tegallalang",
+    "provinsi": "Bali",
+    "wilayah": "Bali dan Nusa Tenggara",
+    "kategori": [
+      "Budaya",
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Hamparan sawah berundak di utara Ubud yang memperlihatkan sistem irigasi subak.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Menyusuri pematang sawah",
+      "Menikmati kopi di tepi lembah"
+    ],
+    "tips": [
+      "Datang pagi sebelum ramai",
+      "Jalur bisa licin setelah hujan"
+    ],
+    "akses": "Sekitar dua puluh menit dari pusat Ubud.",
+    "koordinat": {
+      "lat": -8.4319,
+      "lng": 115.2794
+    },
+    "gambar": [
+      {
+        "src": "/foto/tegallalang-0.webp",
+        "alt": "Foto Sawah Terasering Tegallalang",
+        "kredit": "Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Bali.jpg"
+      },
+      {
+        "src": "/foto/tegallalang-1.webp",
+        "alt": "Foto Sawah Terasering Tegallalang",
+        "kredit": "Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Ubud,_Bali.jpg"
+      },
+      {
+        "src": "/foto/tegallalang-2.webp",
+        "alt": "Foto Sawah Terasering Tegallalang",
+        "kredit": "Freddy eduardo, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Tegalalang_Rice_Terraces.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "danau-beratan",
+    "nama": "Pura Ulun Danu Beratan",
+    "provinsi": "Bali",
+    "wilayah": "Bali dan Nusa Tenggara",
+    "kategori": [
+      "Danau",
+      "Budaya"
+    ],
+    "deskripsi": "Pura bermeru yang tampak mengapung di tepi Danau Beratan, berlatar pegunungan Bedugul.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Berkeliling taman pura",
+      "Berperahu di danau"
+    ],
+    "tips": [
+      "Bawa jaket tipis karena sejuk",
+      "Datang pagi saat kabut tipis"
+    ],
+    "akses": "Sekitar dua jam perjalanan darat dari Denpasar.",
+    "koordinat": {
+      "lat": -8.2752,
+      "lng": 115.1668
+    },
+    "gambar": [
+      {
+        "src": "/foto/danau-beratan-4.webp",
+        "alt": "Foto Pura Ulun Danu Beratan",
+        "kredit": "CEphoto, Uwe Aranas, CC BY-SA 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Brantan_Bali_Pura-Ulun-Danu-Bratan-01.jpg"
+      },
+      {
+        "src": "/foto/danau-beratan-1.webp",
+        "alt": "Foto Pura Ulun Danu Beratan",
+        "kredit": "Alharomain354, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Ulun_Danu_Beratan,_Bali_(1).jpg"
+      },
+      {
+        "src": "/foto/danau-beratan-3.webp",
+        "alt": "Foto Pura Ulun Danu Beratan",
+        "kredit": "Ananta Chandra Priambodo, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Pura_Ulun_Danu_Beratan_Bedugul_Bali.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "danau-kelimutu",
+    "nama": "Danau Kelimutu",
+    "provinsi": "Nusa Tenggara Timur",
+    "wilayah": "Bali dan Nusa Tenggara",
+    "kategori": [
+      "Danau",
+      "Gunung"
+    ],
+    "deskripsi": "Tiga danau kawah di puncak gunung yang warnanya berbeda dan bisa berubah dari waktu ke waktu.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Melihat matahari terbit dari puncak",
+      "Mengunjungi desa Moni"
+    ],
+    "tips": [
+      "Berangkat dini hari dengan jaket",
+      "Jangan melewati pagar kawah"
+    ],
+    "akses": "Perjalanan darat dari Ende menuju Moni.",
+    "koordinat": {
+      "lat": -8.77,
+      "lng": 121.82
+    },
+    "gambar": [
+      {
+        "src": "/foto/danau-kelimutu-3.webp",
+        "alt": "Foto Danau Kelimutu",
+        "kredit": "Bagus Pinandoyo Basuki, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Beautiful_Kelimutu_at_Sunrise.jpg"
+      },
+      {
+        "src": "/foto/danau-kelimutu-0.webp",
+        "alt": "Foto Danau Kelimutu",
+        "kredit": "Rosino, CC BY-SA 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Kelimutu_2007-07-21.jpg"
+      },
+      {
+        "src": "/foto/danau-kelimutu-4.webp",
+        "alt": "Foto Danau Kelimutu",
+        "kredit": "LukeTriton, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Kelimutu_Crater_Lake.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "wae-rebo",
+    "nama": "Desa Wae Rebo",
+    "provinsi": "Nusa Tenggara Timur",
+    "wilayah": "Bali dan Nusa Tenggara",
+    "kategori": [
+      "Budaya",
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Kampung adat Manggarai dengan rumah kerucut Mbaru Niang di lembah pegunungan yang sering diselimuti awan.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Trekking menuju kampung",
+      "Bermalam di rumah adat",
+      "Mengenal tradisi Manggarai"
+    ],
+    "tips": [
+      "Siapkan fisik untuk jalan kaki beberapa jam",
+      "Ikuti upacara penyambutan dan adat setempat"
+    ],
+    "akses": "Perjalanan darat dari Labuan Bajo atau Ruteng ke Denge, lalu berjalan kaki.",
+    "koordinat": {
+      "lat": -8.77,
+      "lng": 120.284
+    },
+    "gambar": [
+      {
+        "src": "/foto/wae-rebo-0.webp",
+        "alt": "Foto Desa Wae Rebo",
+        "kredit": "AsdarMunandar, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Rumah_Adat_Mbaru_Niang.jpg"
+      },
+      {
+        "src": "/foto/wae-rebo-1.webp",
+        "alt": "Foto Desa Wae Rebo",
+        "kredit": "Wayan Yatika, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Waerebo_2000_px.jpg"
+      },
+      {
+        "src": "/foto/wae-rebo-7.webp",
+        "alt": "Foto Desa Wae Rebo",
+        "kredit": "Fitri Mayeni, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Wae_rebo_village,_Ruteng,_NTT,_Indonesia.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "gili-trawangan",
+    "nama": "Gili Trawangan",
+    "provinsi": "Nusa Tenggara Barat",
+    "wilayah": "Bali dan Nusa Tenggara",
+    "kategori": [
+      "Pantai",
+      "Bawah Laut"
+    ],
+    "deskripsi": "Pulau kecil tanpa kendaraan bermotor dengan pantai pasir putih dan titik snorkeling tempat penyu sering terlihat.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Snorkeling bersama penyu",
+      "Bersepeda keliling pulau"
+    ],
+    "tips": [
+      "Jangan menyentuh penyu dan karang",
+      "Cek kondisi ombak sebelum menyeberang"
+    ],
+    "akses": "Kapal dari Bangsal di Lombok atau kapal cepat dari Bali.",
+    "koordinat": {
+      "lat": -8.351,
+      "lng": 116.042
+    },
+    "gambar": [
+      {
+        "src": "/foto/gili-trawangan-1.webp",
+        "alt": "Foto Gili Trawangan",
+        "kredit": "Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:People_on_the_beach,_Gili_Trawangan_(island),_Indonesia.jpg"
+      },
+      {
+        "src": "/foto/gili-trawangan-2.webp",
+        "alt": "Foto Gili Trawangan",
+        "kredit": "Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Turtles,_hatchlings,_Gili_Trawangan_(island),_Indonesia.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "sungai-mahakam",
+    "nama": "Sungai Mahakam",
+    "provinsi": "Kalimantan Timur",
+    "wilayah": "Kalimantan",
+    "kategori": [
+      "Budaya",
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Sungai besar yang menjadi nadi kehidupan Kalimantan Timur, dengan kampung tepi air dan peluang melihat pesut di bagian hulu.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Berperahu menyusuri kampung",
+      "Mengunjungi Museum Mulawarman di Tenggarong"
+    ],
+    "tips": [
+      "Gunakan pemandu untuk perjalanan ke hulu",
+      "Bawa obat antinyamuk"
+    ],
+    "akses": "Dimulai dari Samarinda atau Tenggarong.",
+    "koordinat": {
+      "lat": -0.5,
+      "lng": 117.15
+    },
+    "gambar": [
+      {
+        "src": "/foto/sungai-mahakam-3.webp",
+        "alt": "Foto Sungai Mahakam",
+        "kredit": "Herusutimbul, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Kapal_Tongkang_Batubara_melintas_Sungai_Mahakam.jpg"
+      },
+      {
+        "src": "/foto/sungai-mahakam-5.webp",
+        "alt": "Foto Sungai Mahakam",
+        "kredit": "Herusutimbul, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Perahu_melintasi_sungai_Mahakam_Samarinda.jpg"
+      },
+      {
+        "src": "/foto/sungai-mahakam-2.webp",
+        "alt": "Foto Sungai Mahakam",
+        "kredit": "Hendrojkson, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Kapal_di_sungai_Mahakam,_Samarinda.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "bukit-kelam",
+    "nama": "Bukit Kelam",
+    "provinsi": "Kalimantan Barat",
+    "wilayah": "Kalimantan",
+    "kategori": [
+      "Gunung",
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Batu monolit raksasa yang menjulang di atas hutan Sintang, rumah bagi berbagai jenis kantong semar.",
+    "waktuTerbaik": "Juni sampai September",
+    "aktivitas": [
+      "Mendaki lewat tangga besi bersama pemandu",
+      "Melihat panorama Sintang"
+    ],
+    "tips": [
+      "Jalur curam dan licin saat hujan",
+      "Jangan memetik tumbuhan"
+    ],
+    "akses": "Perjalanan darat dari kota Sintang.",
+    "koordinat": {
+      "lat": 0.085,
+      "lng": 111.64
+    },
+    "gambar": [
+      {
+        "src": "/foto/bukit-kelam-0.webp",
+        "alt": "Foto Bukit Kelam",
+        "kredit": "Zhilal Darma, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Bukit_Kelam_Sintang.jpg"
+      },
+      {
+        "src": "/foto/bukit-kelam-1.webp",
+        "alt": "Foto Bukit Kelam",
+        "kredit": "Bima Rahmanda, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Taman_Wisata_Alam_Bukit_Kelam.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "loksado",
+    "nama": "Loksado",
+    "provinsi": "Kalimantan Selatan",
+    "wilayah": "Kalimantan",
+    "kategori": [
+      "Hutan dan Lembah",
+      "Air Terjun"
+    ],
+    "deskripsi": "Desa di Pegunungan Meratus dengan sungai jernih, hutan, dan tradisi masyarakat Dayak Meratus.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Rakit bambu di Sungai Amandit",
+      "Trekking ke air terjun",
+      "Mengunjungi balai adat"
+    ],
+    "tips": [
+      "Rakit bergantung pada debit sungai",
+      "Hormati adat setempat"
+    ],
+    "akses": "Perjalanan darat sekitar empat jam dari Banjarmasin.",
+    "koordinat": {
+      "lat": -2.78,
+      "lng": 115.5
+    },
+    "gambar": [
+      {
+        "src": "/foto/loksado-6.webp",
+        "alt": "Foto Loksado",
+        "kredit": "Syauqani, CC BY 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Keindahan_alam_maratus_loksado_dan_sungai_amandit_dipagi_hari.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "pasar-terapung",
+    "nama": "Pasar Terapung Lok Baintan",
+    "provinsi": "Kalimantan Selatan",
+    "wilayah": "Kalimantan",
+    "kategori": [
+      "Budaya"
+    ],
+    "deskripsi": "Pasar tradisional di atas sungai, tempat pedagang berjualan hasil kebun dari perahu kecil sejak pagi buta.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Berbelanja dari perahu",
+      "Memotret suasana pagi"
+    ],
+    "tips": [
+      "Datang sebelum pukul tujuh",
+      "Siapkan uang pecahan kecil"
+    ],
+    "akses": "Naik perahu atau jalur darat dari Banjarmasin.",
+    "koordinat": {
+      "lat": -3.3,
+      "lng": 114.67
+    },
+    "gambar": [
+      {
+        "src": "/foto/pasar-terapung-4.webp",
+        "alt": "Foto Pasar Terapung Lok Baintan",
+        "kredit": "Midori, CC BY 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Floating_market_Lok_Baintan.jpg"
+      },
+      {
+        "src": "/foto/pasar-terapung-5.webp",
+        "alt": "Foto Pasar Terapung Lok Baintan",
+        "kredit": "Midori, CC BY 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Lok_Baintan_floating_market_Martapura.jpg"
+      },
+      {
+        "src": "/foto/pasar-terapung-1.webp",
+        "alt": "Foto Pasar Terapung Lok Baintan",
+        "kredit": "Astari28, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Aneka_Buah_Banjarmasin_2.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "pulau-maratua",
+    "nama": "Pulau Maratua",
+    "provinsi": "Kalimantan Timur",
+    "wilayah": "Kalimantan",
+    "kategori": [
+      "Pantai",
+      "Bawah Laut"
+    ],
+    "deskripsi": "Pulau atol berbentuk melengkung di Kepulauan Derawan dengan laguna dangkal dan dinding karang.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Menyelam",
+      "Snorkeling",
+      "Menjelajahi laguna"
+    ],
+    "tips": [
+      "Sediakan uang tunai",
+      "Jaga terumbu karang"
+    ],
+    "akses": "Penerbangan atau kapal cepat dari Berau.",
+    "koordinat": {
+      "lat": 2.22,
+      "lng": 118.6
+    },
+    "gambar": [
+      {
+        "src": "/foto/pulau-maratua-0.webp",
+        "alt": "Foto Pulau Maratua",
+        "kredit": "Deffy Kuswanto, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Side_view_of_Maratua_Island.jpg"
+      },
+      {
+        "src": "/foto/pulau-maratua-5.webp",
+        "alt": "Foto Pulau Maratua",
+        "kredit": "Deffy Kuswanto, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Fishes_on_a_crystal_clear_water_in_Maratua_Island.jpg"
+      },
+      {
+        "src": "/foto/pulau-maratua-6.webp",
+        "alt": "Foto Pulau Maratua",
+        "kredit": "Deffy Kuswanto, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Cloudy_beaches_in_Maratua_Island.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "air-terjun-bantimurung",
+    "nama": "Bantimurung",
+    "provinsi": "Sulawesi Selatan",
+    "wilayah": "Sulawesi",
+    "kategori": [
+      "Air Terjun",
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Air terjun di tengah perbukitan karst Maros, kawasan yang dijuluki kerajaan kupu-kupu.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Berendam di sungai",
+      "Melihat penangkaran kupu-kupu",
+      "Menyusuri gua"
+    ],
+    "tips": [
+      "Hindari akhir pekan jika ingin tenang",
+      "Arus deras di musim hujan"
+    ],
+    "akses": "Sekitar satu jam perjalanan darat dari Makassar.",
+    "koordinat": {
+      "lat": -5.015,
+      "lng": 119.68
+    },
+    "gambar": [
+      {
+        "src": "/foto/air-terjun-bantimurung-1.webp",
+        "alt": "Foto Bantimurung",
+        "kredit": "Benjuni, CC BY-SA 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Bantimurung_National_Park_waterfall.jpg"
+      },
+      {
+        "src": "/foto/air-terjun-bantimurung-5.webp",
+        "alt": "Foto Bantimurung",
+        "kredit": "rahmatrahimnur, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Air_Terjun_Bantimurung.jpg"
+      },
+      {
+        "src": "/foto/air-terjun-bantimurung-4.webp",
+        "alt": "Foto Bantimurung",
+        "kredit": "Chafidwahyu, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Danau_Toakala,_Taman_Nasional_Bantimurung-Bulusaraung.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "rammang-rammang",
+    "nama": "Rammang-Rammang",
+    "provinsi": "Sulawesi Selatan",
+    "wilayah": "Sulawesi",
+    "kategori": [
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Gugusan karst di Maros yang dijelajahi dengan perahu menyusuri sungai, sawah, dan kampung kecil.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Naik perahu ke Kampung Berua",
+      "Menjelajahi gua"
+    ],
+    "tips": [
+      "Bawa topi dan air minum",
+      "Datang pagi agar tidak terik"
+    ],
+    "akses": "Perjalanan darat dari Makassar, lalu perahu dari dermaga.",
+    "koordinat": {
+      "lat": -4.92,
+      "lng": 119.6
+    },
+    "gambar": [
+      {
+        "src": "/foto/rammang-rammang-0.webp",
+        "alt": "Foto Rammang-Rammang",
+        "kredit": "Anhar Karim, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Rammang-Rammang,_Dermaga_2.jpg"
+      },
+      {
+        "src": "/foto/rammang-rammang-1.webp",
+        "alt": "Foto Rammang-Rammang",
+        "kredit": "Mamansukirman06, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:KARST_RAMMANG-RAMMANG.jpg"
+      },
+      {
+        "src": "/foto/rammang-rammang-3.webp",
+        "alt": "Foto Rammang-Rammang",
+        "kredit": "Chafidwahyu, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Area_sawah_tadah_hujan_dengan_bukit_karst_di_rammang-rammang.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "pantai-tanjung-bira",
+    "nama": "Tanjung Bira",
+    "provinsi": "Sulawesi Selatan",
+    "wilayah": "Sulawesi",
+    "kategori": [
+      "Pantai",
+      "Bawah Laut"
+    ],
+    "deskripsi": "Pantai berpasir putih halus di ujung selatan Sulawesi, dekat kampung pembuat kapal pinisi.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Berenang",
+      "Snorkeling di Pulau Liukang",
+      "Melihat pembuatan pinisi"
+    ],
+    "tips": [
+      "Gunakan tabir surya",
+      "Tanya warga soal arus sebelum berenang jauh"
+    ],
+    "akses": "Perjalanan darat sekitar lima jam dari Makassar.",
+    "koordinat": {
+      "lat": -5.615,
+      "lng": 120.46
+    },
+    "gambar": [
+      {
+        "src": "/foto/pantai-tanjung-bira-1.webp",
+        "alt": "Foto Tanjung Bira",
+        "kredit": "Midori, CC BY 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Tanjung_Bira_Sulawesi_Selatan.jpg"
+      },
+      {
+        "src": "/foto/pantai-tanjung-bira-3.webp",
+        "alt": "Foto Tanjung Bira",
+        "kredit": "Midori, CC BY 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Swimming_in_Cape_Bira.jpg"
+      },
+      {
+        "src": "/foto/pantai-tanjung-bira-2.webp",
+        "alt": "Foto Tanjung Bira",
+        "kredit": "Muhammad Imam Adly, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Tanjung_Bira.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "kepulauan-togean",
+    "nama": "Kepulauan Togean",
+    "provinsi": "Sulawesi Tengah",
+    "wilayah": "Sulawesi",
+    "kategori": [
+      "Bawah Laut",
+      "Pantai"
+    ],
+    "deskripsi": "Pulau-pulau terpencil di Teluk Tomini dengan air sebening kaca dan danau ubur-ubur tak menyengat.",
+    "waktuTerbaik": "April sampai November",
+    "aktivitas": [
+      "Snorkeling",
+      "Mengunjungi kampung Bajo",
+      "Berenang di danau ubur-ubur"
+    ],
+    "tips": [
+      "Sinyal dan listrik terbatas",
+      "Jangan pakai kaki katak di danau ubur-ubur"
+    ],
+    "akses": "Kapal dari Ampana atau Gorontalo.",
+    "koordinat": {
+      "lat": -0.4,
+      "lng": 122
+    },
+    "gambar": [
+      {
+        "src": "/foto/kepulauan-togean-3.webp",
+        "alt": "Foto Kepulauan Togean",
+        "kredit": "Benoît Vicart, CC0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Kabalutan_Bajau_village.jpg"
+      },
+      {
+        "src": "/foto/kepulauan-togean-5.webp",
+        "alt": "Foto Kepulauan Togean",
+        "kredit": "Thomasdespin, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Reconnect-resort-buka-buka-island.jpg"
+      },
+      {
+        "src": "/foto/kepulauan-togean-1.webp",
+        "alt": "Foto Kepulauan Togean",
+        "kredit": "Benoît Vicart, CC0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Stilt_house_bajau_Togian.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "danau-linow",
+    "nama": "Danau Linow",
+    "provinsi": "Sulawesi Utara",
+    "wilayah": "Sulawesi",
+    "kategori": [
+      "Danau"
+    ],
+    "deskripsi": "Danau vulkanik kecil di Tomohon yang warnanya berganti antara toska, hijau, dan kuning kecokelatan.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Menikmati danau dari kafe di tepinya",
+      "Mengunjungi pasar Tomohon"
+    ],
+    "tips": [
+      "Aroma belerang cukup terasa",
+      "Jangan berenang"
+    ],
+    "akses": "Sekitar satu setengah jam perjalanan darat dari Manado.",
+    "koordinat": {
+      "lat": 1.27,
+      "lng": 124.82
+    },
+    "gambar": [
+      {
+        "src": "/foto/danau-linow-0.webp",
+        "alt": "Foto Danau Linow",
+        "kredit": "Juxlos, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Lake_Linow_2020.jpg"
+      },
+      {
+        "src": "/foto/danau-linow-1.webp",
+        "alt": "Foto Danau Linow",
+        "kredit": "Tkx, CC BY-SA 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Danu_Linow.jpg"
+      },
+      {
+        "src": "/foto/danau-linow-2.webp",
+        "alt": "Foto Danau Linow",
+        "kredit": "Deazaskia Prihutami, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Belerang_Linow.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "maitara-tidore",
+    "nama": "Pulau Maitara dan Tidore",
+    "provinsi": "Maluku Utara",
+    "wilayah": "Maluku",
+    "kategori": [
+      "Gunung",
+      "Pantai"
+    ],
+    "deskripsi": "Dua pulau berbentuk kerucut yang terlihat jelas dari Ternate, pemandangan yang dikenal dari gambar uang kertas seribu rupiah edisi lama.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Melihat pemandangan dari pesisir Ternate",
+      "Menyeberang ke Maitara",
+      "Berkeliling Tidore"
+    ],
+    "tips": [
+      "Langit paling cerah biasanya pagi hari",
+      "Tanya warga soal jadwal perahu"
+    ],
+    "akses": "Terbang ke Ternate, lalu perahu cepat ke Maitara atau Tidore.",
+    "koordinat": {
+      "lat": 0.73,
+      "lng": 127.38
+    },
+    "gambar": [
+      {
+        "src": "/foto/maitara-tidore-3.webp",
+        "alt": "Foto Pulau Maitara dan Tidore",
+        "kredit": "Fabio Achilli from Milano, Italy, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Pulau_Maitara_and_Pulau_Tidore_from_the_Floridas_Restaurant_in_Pulau_Ternate_(Ternate_Island),_The_Moluccas_(Maluku)_(15202113901).jpg"
+      },
+      {
+        "src": "/foto/maitara-tidore-4.webp",
+        "alt": "Foto Pulau Maitara dan Tidore",
+        "kredit": "Fabio Achilli from Milano, Italy, CC BY 2.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Pulau_Tidore_and_smaller_Pulau_Maitara_from_Benteng_Kalamata_(Kalamata_Fort)_in_Ternate,_The_Moluccas_(Maluku)_(15012708970).jpg"
+      },
+      {
+        "src": "/foto/maitara-tidore-2.webp",
+        "alt": "Foto Pulau Maitara dan Tidore",
+        "kredit": "Oceanmuse, CC BY 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Pulau_Maitara,_dipotret_dari_Pulau_Tidore.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "pulau-morotai",
+    "nama": "Pulau Morotai",
+    "provinsi": "Maluku Utara",
+    "wilayah": "Maluku",
+    "kategori": [
+      "Pantai",
+      "Bawah Laut"
+    ],
+    "deskripsi": "Pulau di bibir Pasifik dengan pulau-pulau kecil berpasir putih dan jejak sejarah Perang Dunia II.",
+    "waktuTerbaik": "April sampai Oktober",
+    "aktivitas": [
+      "Ke Pulau Dodola saat air surut",
+      "Menyelam",
+      "Mengunjungi museum perang"
+    ],
+    "tips": [
+      "Perhatikan jadwal pasang surut",
+      "Sediakan uang tunai"
+    ],
+    "akses": "Penerbangan ke Daruba atau kapal dari Tobelo.",
+    "koordinat": {
+      "lat": 2.05,
+      "lng": 128.3
+    },
+    "gambar": [
+      {
+        "src": "/foto/pulau-morotai-0.webp",
+        "alt": "Foto Pulau Morotai",
+        "kredit": "M.akbar.raf, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:A_beach_on_dodola_island.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "pulau-saparua",
+    "nama": "Pulau Saparua",
+    "provinsi": "Maluku",
+    "wilayah": "Maluku",
+    "kategori": [
+      "Budaya",
+      "Pantai"
+    ],
+    "deskripsi": "Pulau bersejarah dengan Benteng Duurstede di tepi laut dan pantai-pantai yang tenang.",
+    "waktuTerbaik": "Oktober sampai April",
+    "aktivitas": [
+      "Berkunjung ke Benteng Duurstede",
+      "Berenang di pantai sekitar"
+    ],
+    "tips": [
+      "Kapal bergantung cuaca",
+      "Hormati warga setempat"
+    ],
+    "akses": "Kapal dari Tulehu di Pulau Ambon.",
+    "koordinat": {
+      "lat": -3.57,
+      "lng": 128.66
+    },
+    "gambar": [
+      {
+        "src": "/foto/pulau-saparua-3.webp",
+        "alt": "Foto Pulau Saparua",
+        "kredit": "Zhilal Darma, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Benteng_Duurstede_2026_11.jpg"
+      },
+      {
+        "src": "/foto/pulau-saparua-4.webp",
+        "alt": "Foto Pulau Saparua",
+        "kredit": "Zhilal Darma, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Benteng_Duurstede_2026_17.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "pegunungan-arfak",
+    "nama": "Pegunungan Arfak",
+    "provinsi": "Papua Barat",
+    "wilayah": "Papua",
+    "kategori": [
+      "Gunung",
+      "Danau"
+    ],
+    "deskripsi": "Pegunungan sejuk dengan Danau Anggi dan hutan yang menjadi rumah burung cenderawasih.",
+    "waktuTerbaik": "Mei sampai September",
+    "aktivitas": [
+      "Mengamati burung bersama pemandu lokal",
+      "Mengunjungi Danau Anggi"
+    ],
+    "tips": [
+      "Gunakan kendaraan berpenggerak empat roda",
+      "Minta izin warga sebelum masuk hutan"
+    ],
+    "akses": "Perjalanan darat dari Manokwari.",
+    "koordinat": {
+      "lat": -1.35,
+      "lng": 133.9
+    },
+    "gambar": [
+      {
+        "src": "/foto/pegunungan-arfak-4.webp",
+        "alt": "Foto Pegunungan Arfak",
+        "kredit": "Dewipramanik, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Anggi_Gida_%C5%81%C4%85k%C4%99,_Pegunungan_Arfak_Regency,_West_Papua.jpg"
+      },
+      {
+        "src": "/foto/pegunungan-arfak-0.webp",
+        "alt": "Foto Pegunungan Arfak",
+        "kredit": "David Worabay, CC BY-SA 3.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Arfak_Mountains.jpg"
+      },
+      {
+        "src": "/foto/pegunungan-arfak-1.webp",
+        "alt": "Foto Pegunungan Arfak",
+        "kredit": "Elton Airori, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Pegunungan_Arfak_di_Manokwari.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  },
+  {
+    "id": "wasur",
+    "nama": "Taman Nasional Wasur",
+    "provinsi": "Papua Selatan",
+    "wilayah": "Papua",
+    "kategori": [
+      "Hutan dan Lembah"
+    ],
+    "deskripsi": "Sabana dan rawa luas di Merauke dengan rumah semut raksasa dan beragam burung air.",
+    "waktuTerbaik": "Juli sampai Agustus",
+    "aktivitas": [
+      "Melihat rumah semut Musamus",
+      "Mengamati burung"
+    ],
+    "tips": [
+      "Datang di musim kemarau agar jalan bisa dilalui",
+      "Bawa air minum"
+    ],
+    "akses": "Perjalanan darat dari kota Merauke.",
+    "koordinat": {
+      "lat": -8.6,
+      "lng": 140.8
+    },
+    "gambar": [
+      {
+        "src": "/foto/wasur-0.webp",
+        "alt": "Foto Taman Nasional Wasur",
+        "kredit": "Arifrudiana 011213, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Melaleuca.Sp_lahan_basah_TN_Wasur.jpg"
+      },
+      {
+        "src": "/foto/wasur-2.webp",
+        "alt": "Foto Taman Nasional Wasur",
+        "kredit": "Dizzmania, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:Rumah_Semut.jpg"
+      },
+      {
+        "src": "/foto/wasur-1.webp",
+        "alt": "Foto Taman Nasional Wasur",
+        "kredit": "Arifrudiana 011213, CC BY-SA 4.0, Wikimedia Commons",
+        "sumber": "https://commons.wikimedia.org/wiki/File:TN_Wasur.jpg"
+      }
+    ],
+    "perluVerifikasi": [
+      "waktuTerbaik",
+      "akses",
+      "koordinat",
+      "tips"
+    ]
+  }
+]

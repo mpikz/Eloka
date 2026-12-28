@@ -1,0 +1,172 @@
+@import "@fontsource/poppins/400.css";
+@import "@fontsource/poppins/500.css";
+@import "@fontsource/poppins/600.css";
+@import "@fontsource/poppins/700.css";
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Poppins", system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-denim: var(--denim);
+  --color-logo: var(--logo);
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+  --radius-xl: var(--radius);
+  --shadow-kartu: 0 18px 36px rgba(31, 42, 28, 0.18);
+}
+
+/* Hanya satu tema terang. Palet: Pistachio #B9C255, Frost #E6F1FA, Iced Denim #5798D7. */
+:root {
+  color-scheme: light;
+  --denim: #5798d7;
+  --logo: #b9c255;
+  --background: #e6f1fa;
+  --foreground: #1f2a1c;
+  --card: #ffffff;
+  --card-foreground: #1f2a1c;
+  --popover: #ffffff;
+  --popover-foreground: #1f2a1c;
+  --primary: #b9c255;
+  --primary-hover: #c9d26b;
+  --primary-foreground: #1f2a1c;
+  --secondary: color-mix(in srgb, #b9c255 28%, #ffffff);
+  --secondary-foreground: #1f2a1c;
+  --muted: color-mix(in srgb, #5798d7 14%, #ffffff);
+  --muted-foreground: rgba(31, 42, 28, 0.8);
+  --accent: color-mix(in srgb, #b9c255 35%, #ffffff);
+  --accent-foreground: #1f2a1c;
+  --destructive: #8a1c1c;
+  --border: color-mix(in srgb, #5798d7 30%, #ffffff);
+  --input: color-mix(in srgb, #5798d7 60%, #1f2a1c 10%);
+  --ring: #1f2a1c;
+  --radius: 8px;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground overflow-x-clip antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+.leaflet-container {
+  background: var(--card);
+  font-family: inherit;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: var(--popover);
+  color: var(--popover-foreground);
+}
+.leaflet-popup-content {
+  margin: 12px;
+  font-size: 14px;
+}
+.leaflet-container .leaflet-popup-content a,
+.leaflet-container a.leaflet-popup-close-button {
+  color: var(--foreground);
+}
+.pin span {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--primary);
+  border: 2px solid var(--foreground);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* pin jatuh saat muncul; memakai translate/scale agar tidak menimpa transform posisi */
+@media (prefers-reduced-motion: no-preference) {
+  .pin span {
+    animation: pin-jatuh 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  }
+  .pin-aktif span {
+    animation: pin-pantul 0.9s ease-in-out infinite alternate;
+  }
+}
+.pin-aktif span {
+  background: var(--denim);
+  scale: 1.35;
+}
+@keyframes pin-jatuh {
+  from {
+    opacity: 0;
+    translate: 0 -28px;
+  }
+}
+@keyframes pin-pantul {
+  to {
+    translate: 0 -8px;
+  }
+}
+
+.nomor-pin span {
+  display: flex;
+  width: 30px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(31, 42, 28, 0.4);
+}
+/* garis putus-putus berjalan ke arah tujuan */
+@media (prefers-reduced-motion: no-preference) {
+  .garis-rute {
+    animation: rute-jalan 1s linear infinite;
+  }
+}
+@keyframes rute-jalan {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
